@@ -75,6 +75,9 @@ Each project covers one stage of the reporting journey, so together they form a 
 
 | Project | What it does | Built with | Updated |
 |---|---|---|---|
+| **[Excel To Html Dashboard](https://github.com/Swami529796/excel-to-html-dashboard)** | Turns any Excel/CSV file and a short YAML spec (or no spec, in auto mode) into one self-contained, filterable HTML dashboard that opens offline with no server. | `dashboard` `data-visualization` `excel` `plotly` `python` | 14 Dec 2026 |
+| **[Monte Carlo Budget Simulator](https://github.com/Swami529796/monte-carlo-budget-simulator)** | Monte Carlo risk analysis of a driver-based profit budget: correlated inputs, P10/P50/P90, tornado and rank-correlation sensitivity, what-if mitigations. | `finance` `monte-carlo` `numpy` `python` `risk-analysis` | 14 Dec 2026 |
+| **[Cash Flow Forecaster](https://github.com/Swami529796/cash-flow-forecaster)** | 13-week cash forecast that predicts receipts invoice by invoice from each customer's real payment habits, with a P10/P90 range, backtest, scenarios and collections list. | `cash-management` `finance` `forecasting` `pandas` `python` | 14 Dec 2026 |
 | **[Kpi Anomaly Alerts](https://github.com/Swami529796/kpi-anomaly-alerts)** | Weekday-aware KPI anomaly detection in Python: robust median/MAD baselines, a ranked morning HTML/email digest, and an honest backtest against fixed thresholds. | `anomaly-detection` `automation` `monitoring` `pandas` `python` | 15 Nov 2026 |
 | **[Data Quality Profiler](https://github.com/Swami529796/data-quality-profiler)** | Profiles any CSV or Excel file with no setup, checks optional YAML business rules, and writes an HTML and Excel data quality report with a 0-100 score. | `automation` `data-profiling` `data-quality` `pandas` `python` | 15 Nov 2026 |
 | **[Excel Workbook Diff](https://github.com/Swami529796/excel-workbook-diff)** | Track changes for Excel: compares two workbook versions and reports added, removed and moved rows, changed cells and formulas overwritten by typed numbers. | `automation` `excel` `openpyxl` `python` `version-control` | 15 Nov 2026 |
@@ -90,6 +93,7 @@ Each project covers one stage of the reporting journey, so together they form a 
 
 | Project | What it does | Built with | Updated |
 |---|---|---|---|
+| **[SQL Report Factory](https://github.com/Swami529796/sql-report-factory)** | Turns a folder of parameterised SQL files and a YAML report pack into a formatted, checked Excel month-end pack with one command. | `automation` `python` `reporting` `sql` `sqlite` | 14 Dec 2026 |
 | **[SQL Python Customer Segmentation](https://github.com/Swami529796/sql-python-customer-segmentation)** | ETL pipeline: cleans a messy order export, loads SQLite, segments customers with SQL (RFM, cohorts) and outputs charts plus an Excel workbook. | `etl` `pandas` `python` `rfm-analysis` `sql` | 14 Nov 2026 |
 | **[SQL Sales Analytics](https://github.com/Swami529796/sql-sales-analytics)** | 27 business questions answered in SQL: window functions, CTEs, RFM segmentation, cohort retention, Pareto and market basket analysis. | `analytics` `data-analysis` `sql` `sqlite` `window-functions` | 14 Nov 2026 |
 
@@ -97,6 +101,7 @@ Each project covers one stage of the reporting journey, so together they form a 
 
 | Project | What it does | Built with | Updated |
 |---|---|---|---|
+| **[Mini Pipeline Orchestrator](https://github.com/Swami529796/mini-pipeline-orchestrator)** | Small Python task runner for data pipelines: YAML tasks, dependency order, parallel runs, retries, make-style skips, resume, SQLite history and an HTML report. | `automation` `data-engineering` `etl-pipeline` `python` `workflow` | 14 Dec 2026 |
 | **[ETL FX Rates Pipeline](https://github.com/Swami529796/etl-fx-rates-pipeline)** | Incremental ETL from a public exchange-rate API into SQLite, used to convert multi-currency invoices to INR at the rate on each invoice date. | `api` `data-engineering` `etl-pipeline` `python` `sqlite` | 14 Nov 2026 |
 | **[ETL Sales Data Warehouse](https://github.com/Swami529796/etl-sales-data-warehouse)** | Incremental ETL pipeline: CSV, Excel and JSON sources into a star-schema warehouse, with idempotent loads, rejected-row tracking and quality checks. | `data-engineering` `data-warehouse` `etl-pipeline` `python` `sqlite` | 14 Nov 2026 |
 
@@ -104,6 +109,8 @@ Each project covers one stage of the reporting journey, so together they form a 
 
 | Project | What it does | Built with | Updated |
 |---|---|---|---|
+| **[Customer Feedback Text Analytics](https://github.com/Swami529796/customer-feedback-text-analytics)** | Turns free-text customer comments into counted, trended themes with example quotes, using TF-IDF + NMF, keyword themes and a word-list sentiment score. | `data-science` `nlp` `python` `scikit-learn` `text-analytics` | 14 Dec 2026 |
+| **[Ab Test Analyzer](https://github.com/Swami529796/ab-test-analyzer)** | A/B test analyzer: health checks (sample ratio mismatch, duration, duplicates, novelty), lift with confidence intervals, Holm, Bayesian view and a plain-English verdict. | `ab-testing` `data-science` `experimentation` `python` `statistics` | 13 Dec 2026 |
 | **[Inventory Reorder Optimizer](https://github.com/Swami529796/inventory-reorder-optimizer)** | Item-level safety stock, reorder point and order quantity (ABC-XYZ, intermittent demand), tested by day-by-day replay against a 30-days-of-stock rule. | `data-science` `inventory-optimization` `pandas` `python` `supply-chain` | 16 Nov 2026 |
 | **[Market Basket Recommender](https://github.com/Swami529796/market-basket-recommender)** | Market basket analysis in Python: hand-written Apriori, rules checked for lift and significance, customers-also-bought lists, bundle estimates and a hold-out test. | `data-science` `pandas` `python` `recommendation` `retail-analytics` | 16 Nov 2026 |
 | **[Price Elasticity Optimizer](https://github.com/Swami529796/price-elasticity-optimizer)** | Estimates each product's price elasticity from weekly sales (log-log OLS with partial pooling) and recommends capped, profit-maximising prices. | `data-science` `pricing` `python` `regression` `statsmodels` | 16 Nov 2026 |
@@ -131,11 +138,11 @@ I rebuild my VBA projects in Python to compare the two approaches honestly. Neit
 ## 🕒 Latest activity
 
 <!--START:activity-->
-- `16 Nov 2026` &nbsp; **[inventory-reorder-optimizer](https://github.com/Swami529796/inventory-reorder-optimizer)**: Add Inventory Reorder Optimizer: ABC-XYZ policy, simulation, sample data, tests and docs
-- `16 Nov 2026` &nbsp; **[market-basket-recommender](https://github.com/Swami529796/market-basket-recommender)**: Add Market Basket Recommender: Apriori rules, recommendations, bundles, evaluation, sample data, tests and docs
-- `16 Nov 2026` &nbsp; **[price-elasticity-optimizer](https://github.com/Swami529796/price-elasticity-optimizer)**: Add Price Elasticity Optimizer: estimates, capped price recommendations, sample data, tests and docs
-- `16 Nov 2026` &nbsp; **[customer-lifetime-value](https://github.com/Swami529796/customer-lifetime-value)**: Add Customer Lifetime Value Prediction: model, holdout test, sample data, tests and docs
-- `15 Nov 2026` &nbsp; **[expense-fraud-detection](https://github.com/Swami529796/expense-fraud-detection)**: Add Expense Claim Audit: rules, Benford test, model, sample data, tests and docs
+- `14 Dec 2026` &nbsp; **[mini-pipeline-orchestrator](https://github.com/Swami529796/mini-pipeline-orchestrator)**: Use a neutral example path in the README error sample
+- `14 Dec 2026` &nbsp; **[sql-report-factory](https://github.com/Swami529796/sql-report-factory)**: Add SQL Report Factory: parameterised SQL, YAML packs, checks, burst mode, sample database, tests and docs
+- `14 Dec 2026` &nbsp; **[excel-to-html-dashboard](https://github.com/Swami529796/excel-to-html-dashboard)**: Add Excel to HTML Dashboard: YAML specs, auto mode, offline HTML, sample data, tests and docs
+- `14 Dec 2026` &nbsp; **[monte-carlo-budget-simulator](https://github.com/Swami529796/monte-carlo-budget-simulator)**: Add Monte Carlo Budget Risk Simulator: correlated simulation, sensitivity, what-if, sample model, tests and docs
+- `14 Dec 2026` &nbsp; **[cash-flow-forecaster](https://github.com/Swami529796/cash-flow-forecaster)**: Add 13-Week Cash Flow Forecaster: behaviour-based receipts, simulation, backtest, sample data, tests and docs
 <!--END:activity-->
 
 ## 📫 Let's connect
@@ -145,5 +152,5 @@ I'm always glad to talk with fellow data and automation professionals.
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/swaminathan-narayanan-9781a7154/)
 
 <!--START:updated-->
-<sub>🔄 Project list and stats last refreshed automatically on 26 Nov 2026 by a GitHub Action in this repository.</sub>
+<sub>🔄 Project list and stats last refreshed automatically on 14 Dec 2026 by a GitHub Action in this repository.</sub>
 <!--END:updated-->
