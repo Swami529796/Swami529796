@@ -2,19 +2,19 @@
 <style>.n{font:700 34px "Segoe UI",Helvetica,Arial,sans-serif;fill:#fff}.l{font:400 13px "Segoe UI",Helvetica,Arial,sans-serif;fill:#bcd6ea}.h{font:600 13px "Segoe UI",Helvetica,Arial,sans-serif;fill:#bcd6ea;letter-spacing:1px}.g{font:400 13px "Segoe UI",Helvetica,Arial,sans-serif;fill:#fff}</style>
 <rect width="1000" height="150" rx="14" fill="#12324f"/>
 <text x="36" y="38" class="h">PORTFOLIO AT A GLANCE</text>
-<text x="36" y="92" class="n">33</text><text x="36" y="116" class="l">Projects</text>
+<text x="36" y="92" class="n">36</text><text x="36" y="116" class="l">Projects</text>
 <text x="116" y="92" class="n">5</text><text x="116" y="116" class="l">VBA</text>
-<text x="196" y="92" class="n">13</text><text x="196" y="116" class="l">Python</text>
-<text x="276" y="92" class="n">3</text><text x="276" y="116" class="l">SQL</text>
-<text x="356" y="92" class="n">3</text><text x="356" y="116" class="l">ETL</text>
+<text x="196" y="92" class="n">12</text><text x="196" y="116" class="l">Automation</text>
+<text x="276" y="92" class="n">4</text><text x="276" y="116" class="l">Finance</text>
+<text x="356" y="92" class="n">6</text><text x="356" y="116" class="l">SQL + ETL</text>
 <text x="436" y="92" class="n">9</text><text x="436" y="116" class="l">Data science</text>
 <text x="520" y="38" class="h">CODE BY LANGUAGE</text>
 <clipPath id="bar"><rect x="520.0" y="58" width="444.0" height="14" rx="7"/></clipPath><g clip-path="url(#bar)">
-<rect x="520.0" y="58" width="397.1" height="14" fill="#3776ab"/>
-<rect x="917.1" y="58" width="36.1" height="14" fill="#867db1"/>
-<rect x="953.2" y="58" width="10.8" height="14" fill="#e38c00"/>
+<rect x="520.0" y="58" width="404.0" height="14" fill="#3776ab"/>
+<rect x="924.0" y="58" width="30.8" height="14" fill="#867db1"/>
+<rect x="954.8" y="58" width="9.2" height="14" fill="#e38c00"/>
 </g>
-<circle cx="525" cy="96" r="5" fill="#3776ab"/><text x="538" y="100" class="g">Python 87%</text>
-<circle cx="675" cy="96" r="5" fill="#867db1"/><text x="688" y="100" class="g">VBA 8%</text>
+<circle cx="525" cy="96" r="5" fill="#3776ab"/><text x="538" y="100" class="g">Python 89%</text>
+<circle cx="675" cy="96" r="5" fill="#867db1"/><text x="688" y="100" class="g">VBA 7%</text>
 <circle cx="825" cy="96" r="5" fill="#e38c00"/><text x="838" y="100" class="g">SQL 2%</text>
 </svg>

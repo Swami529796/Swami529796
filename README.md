@@ -30,20 +30,22 @@ Everything here is **practical and documented**: each project starts from a busi
 
 Each project covers one stage of the reporting journey, so together they form a complete toolkit.
 
-<p align="center"><b>📥 Collect &nbsp;→&nbsp; 🧹 Clean &nbsp;→&nbsp; 🔗 Consolidate &nbsp;→&nbsp; ⚖️ Reconcile &nbsp;→&nbsp; 🧮 Analyse &nbsp;→&nbsp; 🔮 Predict &nbsp;→&nbsp; 📄 Report &nbsp;→&nbsp; ✉️ Distribute &nbsp;→&nbsp; 📊 Dashboard</b></p>
+<p align="center"><b>📥 Collect &nbsp;→&nbsp; 🧹 Clean &nbsp;→&nbsp; ⚖️ Reconcile &nbsp;→&nbsp; 🛡️ Audit &nbsp;→&nbsp; 🧮 Analyse &nbsp;→&nbsp; 🔮 Predict &nbsp;→&nbsp; 💰 Plan &nbsp;→&nbsp; 📄 Report &nbsp;→&nbsp; 📊 Dashboard</b></p>
 
 | Stage | Project |
 |---|---|
-| 📥 Collect | [PDF Invoice Extractor](https://github.com/Swami529796/python-pdf-invoice-extractor), [Sales Data Warehouse ETL](https://github.com/Swami529796/etl-sales-data-warehouse) and [FX Rates ETL](https://github.com/Swami529796/etl-fx-rates-pipeline) (Python + SQL) |
-| 🧹 Clean | [Data Cleaning Toolkit](https://github.com/Swami529796/excel-data-cleaning-toolkit) (VBA ribbon add-in) |
+| 📥 Collect | [PDF Invoice Extractor](https://github.com/Swami529796/python-pdf-invoice-extractor), [Sales Data Warehouse ETL](https://github.com/Swami529796/etl-sales-data-warehouse) and [FX Rates ETL](https://github.com/Swami529796/etl-fx-rates-pipeline) (Python + SQL); [Folder Watcher & File Router](https://github.com/Swami529796/folder-watcher-file-router) files the inbox automatically |
+| 🧹 Clean | [Data Cleaning Toolkit](https://github.com/Swami529796/excel-data-cleaning-toolkit) (VBA ribbon add-in); [Data Quality Profiler](https://github.com/Swami529796/data-quality-profiler) and [Fuzzy Duplicate Finder](https://github.com/Swami529796/fuzzy-duplicate-finder) (Python) |
 | 🔗 Consolidate | File Consolidator in [VBA](https://github.com/Swami529796/excel-file-consolidator) and [Python](https://github.com/Swami529796/python-file-consolidator) |
-| ⚖️ Reconcile | [Data Reconciliation Tool](https://github.com/Swami529796/excel-data-reconciliation) (VBA) |
-| 🧮 Analyse | [SQL Sales Analytics](https://github.com/Swami529796/sql-sales-analytics) and [Customer Segmentation Pipeline](https://github.com/Swami529796/sql-python-customer-segmentation) (SQL + Python) |
-| 🔮 Predict | [Sales Forecasting](https://github.com/Swami529796/sales-forecasting-python) and [Customer Churn Prediction](https://github.com/Swami529796/customer-churn-prediction) (Python, scikit-learn) |
-| 📄 Report | Report Generator in [VBA](https://github.com/Swami529796/excel-report-generator) and [Python](https://github.com/Swami529796/python-report-generator) |
+| ⚖️ Reconcile | [Data Reconciliation Tool](https://github.com/Swami529796/excel-data-reconciliation) (VBA); [Bank Reconciliation with fuzzy matching](https://github.com/Swami529796/bank-reconciliation-fuzzy-matcher) and [Excel Workbook Diff](https://github.com/Swami529796/excel-workbook-diff) (Python) |
+| 🛡️ Audit | [Excel Formula Auditor](https://github.com/Swami529796/excel-formula-auditor), [Expense Claim Audit](https://github.com/Swami529796/expense-fraud-detection) and [KPI Anomaly Alerts](https://github.com/Swami529796/kpi-anomaly-alerts) |
+| 🧮 Analyse | [SQL Sales Analytics](https://github.com/Swami529796/sql-sales-analytics) and [Customer Segmentation Pipeline](https://github.com/Swami529796/sql-python-customer-segmentation) (SQL + Python); [Market Basket](https://github.com/Swami529796/market-basket-recommender), [A/B Test Analyzer](https://github.com/Swami529796/ab-test-analyzer) and [Customer Feedback Text Analytics](https://github.com/Swami529796/customer-feedback-text-analytics) |
+| 🔮 Predict | [Sales Forecasting](https://github.com/Swami529796/sales-forecasting-python) and [Customer Churn Prediction](https://github.com/Swami529796/customer-churn-prediction) (Python, scikit-learn); [Customer Lifetime Value](https://github.com/Swami529796/customer-lifetime-value), [Price Elasticity](https://github.com/Swami529796/price-elasticity-optimizer) and [Inventory Reorder](https://github.com/Swami529796/inventory-reorder-optimizer) |
+| 💰 Plan | [13-Week Cash Flow Forecaster](https://github.com/Swami529796/cash-flow-forecaster), [Monte Carlo Budget Risk](https://github.com/Swami529796/monte-carlo-budget-simulator) and [Budget Variance Commentary](https://github.com/Swami529796/budget-variance-commentary) |
+| 📄 Report | Report Generator in [VBA](https://github.com/Swami529796/excel-report-generator) and [Python](https://github.com/Swami529796/python-report-generator); [SQL Report Factory](https://github.com/Swami529796/sql-report-factory) builds the month-end Excel pack from SQL |
 | ✉️ Distribute | [Excel Report Distributor](https://github.com/Swami529796/python-excel-report-distributor) (Python: one workbook and email draft per person) |
-| 📊 Dashboard | [Sales Dashboard](https://github.com/Swami529796/sales-dashboard-flask) (Flask + Excel) |
-| 🧰 Foundation | [VBA Utilities Library](https://github.com/Swami529796/vba-utilities-library) (logging, error handling, arrays, files) |
+| 📊 Dashboard | [Sales Dashboard](https://github.com/Swami529796/sales-dashboard-flask) (Flask + Excel); [Excel to HTML Dashboard](https://github.com/Swami529796/excel-to-html-dashboard) (one offline file, no server) |
+| 🧰 Foundation | [VBA Utilities Library](https://github.com/Swami529796/vba-utilities-library) (logging, error handling, arrays, files); [Mini Pipeline Orchestrator](https://github.com/Swami529796/mini-pipeline-orchestrator) runs the steps in order with retries |
 
 ## 🛠️ Toolbox
 
@@ -71,23 +73,41 @@ Each project covers one stage of the reporting journey, so together they form a 
 | **[Excel Data Reconciliation](https://github.com/Swami529796/excel-data-reconciliation)** | Compare two datasets on a key in Excel: flags matches, mismatches (with the differing columns), missing records and duplicates. VBA. | `automation` `data-quality` `excel` `reconciliation` `vba` | 14 Nov 2026 |
 | **[Excel Report Generator](https://github.com/Swami529796/excel-report-generator)** | Build a formatted monthly PDF report per region with KPIs, product breakdown and trend chart, plus Outlook drafts. VBA. | `automation` `excel` `outlook` `reporting` `vba` | 31 Oct 2026 |
 
-### 🐍 Python
+### 📊 Python + Excel Automation
 
 | Project | What it does | Built with | Updated |
 |---|---|---|---|
 | **[Excel To Html Dashboard](https://github.com/Swami529796/excel-to-html-dashboard)** | Turns any Excel/CSV file and a short YAML spec (or no spec, in auto mode) into one self-contained, filterable HTML dashboard that opens offline with no server. | `dashboard` `data-visualization` `excel` `plotly` `python` | 14 Dec 2026 |
-| **[Monte Carlo Budget Simulator](https://github.com/Swami529796/monte-carlo-budget-simulator)** | Monte Carlo risk analysis of a driver-based profit budget: correlated inputs, P10/P50/P90, tornado and rank-correlation sensitivity, what-if mitigations. | `finance` `monte-carlo` `numpy` `python` `risk-analysis` | 14 Dec 2026 |
-| **[Cash Flow Forecaster](https://github.com/Swami529796/cash-flow-forecaster)** | 13-week cash forecast that predicts receipts invoice by invoice from each customer's real payment habits, with a P10/P90 range, backtest, scenarios and collections list. | `cash-management` `finance` `forecasting` `pandas` `python` | 14 Dec 2026 |
-| **[Kpi Anomaly Alerts](https://github.com/Swami529796/kpi-anomaly-alerts)** | Weekday-aware KPI anomaly detection in Python: robust median/MAD baselines, a ranked morning HTML/email digest, and an honest backtest against fixed thresholds. | `anomaly-detection` `automation` `monitoring` `pandas` `python` | 15 Nov 2026 |
-| **[Data Quality Profiler](https://github.com/Swami529796/data-quality-profiler)** | Profiles any CSV or Excel file with no setup, checks optional YAML business rules, and writes an HTML and Excel data quality report with a 0-100 score. | `automation` `data-profiling` `data-quality` `pandas` `python` | 15 Nov 2026 |
 | **[Excel Workbook Diff](https://github.com/Swami529796/excel-workbook-diff)** | Track changes for Excel: compares two workbook versions and reports added, removed and moved rows, changed cells and formulas overwritten by typed numbers. | `automation` `excel` `openpyxl` `python` `version-control` | 15 Nov 2026 |
-| **[Bank Reconciliation Fuzzy Matcher](https://github.com/Swami529796/bank-reconciliation-fuzzy-matcher)** | Staged bank reconciliation in Python: exact, date-window, fuzzy and one-to-many matching with confidence scores, a review list and measured precision/recall. | `automation` `finance` `fuzzy-matching` `pandas` `python` | 15 Nov 2026 |
 | **[Excel Formula Auditor](https://github.com/Swami529796/excel-formula-auditor)** | Audits Excel workbooks for risky formulas: broken patterns, typed-over values, short SUM ranges, #REF! errors and hard-coded numbers. Python + openpyxl. | `audit` `automation` `excel` `openpyxl` `python` | 15 Nov 2026 |
 | **[Sales Dashboard Flask](https://github.com/Swami529796/sales-dashboard-flask)** | Interactive sales dashboard that reads straight from an Excel workbook: Flask, pandas and Chart.js with filters and period comparison. | `chartjs` `dashboard` `excel` `flask` `pandas` | 14 Nov 2026 |
-| **[Python Report Generator](https://github.com/Swami529796/python-report-generator)** | Generate a one-page PDF sales report per region with KPIs, product breakdown and trend chart. Python rebuild of my VBA report generator. | `automation` `matplotlib` `pandas` `pdf` `python` | 14 Nov 2026 |
 | **[Python File Consolidator](https://github.com/Swami529796/python-file-consolidator)** | Merge every Excel/CSV file in a folder into one master workbook with header validation and an audit log. Python rebuild of my VBA consolidator. | `automation` `data-consolidation` `excel` `openpyxl` `pandas` | 14 Nov 2026 |
 | **[Python Excel Report Distributor](https://github.com/Swami529796/python-excel-report-distributor)** | Split a master workbook into one formatted Excel report per person and prepare an email draft for each, with the report attached. | `automation` `excel` `openpyxl` `python` `reporting` | 14 Nov 2026 |
+
+### 🐍 Python Automation
+
+| Project | What it does | Built with | Updated |
+|---|---|---|---|
+| **[Folder Watcher File Router](https://github.com/Swami529796/folder-watcher-file-router)** | Watches a shared accounts inbox, identifies invoices, bank statements, POs and payroll files by YAML rules, renames and files them safely with an audit log and undo. | `automation` `document-processing` `file-management` `python` `workflow` | 23 Dec 2026 |
+| **[Python Report Generator](https://github.com/Swami529796/python-report-generator)** | Generate a one-page PDF sales report per region with KPIs, product breakdown and trend chart. Python rebuild of my VBA report generator. | `automation` `matplotlib` `pandas` `pdf` `python` | 14 Nov 2026 |
 | **[Python PDF Invoice Extractor](https://github.com/Swami529796/python-pdf-invoice-extractor)** | Extract invoice data from PDFs in different vendor layouts into Excel, with arithmetic checks, duplicate detection and an issues log. | `automation` `invoice-processing` `pandas` `pdf` `python` | 14 Nov 2026 |
+
+### 💰 Finance Analytics
+
+| Project | What it does | Built with | Updated |
+|---|---|---|---|
+| **[Budget Variance Commentary](https://github.com/Swami529796/budget-variance-commentary)** | Month-end budget vs actual variance analysis with price-volume-mix, materiality, timing and recurring flags, and rule-based drafted commentary in Rs lakh/crore. | `finance` `fp-and-a` `pandas` `python` `reporting` | 23 Dec 2026 |
+| **[Monte Carlo Budget Simulator](https://github.com/Swami529796/monte-carlo-budget-simulator)** | Monte Carlo risk analysis of a driver-based profit budget: correlated inputs, P10/P50/P90, tornado and rank-correlation sensitivity, what-if mitigations. | `finance` `monte-carlo` `numpy` `python` `risk-analysis` | 14 Dec 2026 |
+| **[Cash Flow Forecaster](https://github.com/Swami529796/cash-flow-forecaster)** | 13-week cash forecast that predicts receipts invoice by invoice from each customer's real payment habits, with a P10/P90 range, backtest, scenarios and collections list. | `cash-management` `finance` `forecasting` `pandas` `python` | 14 Dec 2026 |
+| **[Bank Reconciliation Fuzzy Matcher](https://github.com/Swami529796/bank-reconciliation-fuzzy-matcher)** | Staged bank reconciliation in Python: exact, date-window, fuzzy and one-to-many matching with confidence scores, a review list and measured precision/recall. | `automation` `finance` `fuzzy-matching` `pandas` `python` | 15 Nov 2026 |
+
+### 🔍 Data Quality &amp; Monitoring
+
+| Project | What it does | Built with | Updated |
+|---|---|---|---|
+| **[Fuzzy Duplicate Finder](https://github.com/Swami529796/fuzzy-duplicate-finder)** | Finds duplicate customers and vendors in an ERP master despite spelling, abbreviation and format differences, with GSTIN/PAN rules and an Excel review step. | `data-quality` `fuzzy-matching` `master-data` `python` `rapidfuzz` | 23 Dec 2026 |
+| **[Kpi Anomaly Alerts](https://github.com/Swami529796/kpi-anomaly-alerts)** | Weekday-aware KPI anomaly detection in Python: robust median/MAD baselines, a ranked morning HTML/email digest, and an honest backtest against fixed thresholds. | `anomaly-detection` `automation` `monitoring` `pandas` `python` | 15 Nov 2026 |
+| **[Data Quality Profiler](https://github.com/Swami529796/data-quality-profiler)** | Profiles any CSV or Excel file with no setup, checks optional YAML business rules, and writes an HTML and Excel data quality report with a 0-100 score. | `automation` `data-profiling` `data-quality` `pandas` `python` | 15 Nov 2026 |
 
 ### 🗄️ SQL
 
@@ -138,11 +158,11 @@ I rebuild my VBA projects in Python to compare the two approaches honestly. Neit
 ## 🕒 Latest activity
 
 <!--START:activity-->
+- `23 Dec 2026` &nbsp; **[fuzzy-duplicate-finder](https://github.com/Swami529796/fuzzy-duplicate-finder)**: Add Fuzzy Duplicate Finder: standardisation, blocking, scoring, clustering, review workflow, sample data, tests and docs
+- `23 Dec 2026` &nbsp; **[budget-variance-commentary](https://github.com/Swami529796/budget-variance-commentary)**: Add Budget Variance Commentary: variance analysis, PVM, flags, drafted commentary, sample data, tests and docs
+- `23 Dec 2026` &nbsp; **[folder-watcher-file-router](https://github.com/Swami529796/folder-watcher-file-router)**: Add Folder Watcher and File Router: YAML rules, safe moves, audit log, undo, sample inbox, tests and docs
 - `14 Dec 2026` &nbsp; **[mini-pipeline-orchestrator](https://github.com/Swami529796/mini-pipeline-orchestrator)**: Use a neutral example path in the README error sample
 - `14 Dec 2026` &nbsp; **[sql-report-factory](https://github.com/Swami529796/sql-report-factory)**: Add SQL Report Factory: parameterised SQL, YAML packs, checks, burst mode, sample database, tests and docs
-- `14 Dec 2026` &nbsp; **[excel-to-html-dashboard](https://github.com/Swami529796/excel-to-html-dashboard)**: Add Excel to HTML Dashboard: YAML specs, auto mode, offline HTML, sample data, tests and docs
-- `14 Dec 2026` &nbsp; **[monte-carlo-budget-simulator](https://github.com/Swami529796/monte-carlo-budget-simulator)**: Add Monte Carlo Budget Risk Simulator: correlated simulation, sensitivity, what-if, sample model, tests and docs
-- `14 Dec 2026` &nbsp; **[cash-flow-forecaster](https://github.com/Swami529796/cash-flow-forecaster)**: Add 13-Week Cash Flow Forecaster: behaviour-based receipts, simulation, backtest, sample data, tests and docs
 <!--END:activity-->
 
 ## 📫 Let's connect
@@ -152,5 +172,5 @@ I'm always glad to talk with fellow data and automation professionals.
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/swaminathan-narayanan-9781a7154/)
 
 <!--START:updated-->
-<sub>🔄 Project list and stats last refreshed automatically on 14 Dec 2026 by a GitHub Action in this repository.</sub>
+<sub>🔄 Project list and stats last refreshed automatically on 23 Dec 2026 by a GitHub Action in this repository.</sub>
 <!--END:updated-->

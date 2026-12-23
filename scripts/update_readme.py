@@ -34,9 +34,14 @@ GROUPS = [
     ("🔄 ETL &amp; Data Pipelines", "etl-pipeline"),
     ("🗄️ SQL", "sql"),
     ("📗 Excel &amp; VBA", "vba"),
-    ("🐍 Python", "python"),
+    ("💰 Finance Analytics", "finance"),
+    ("🔍 Data Quality &amp; Monitoring", "data-quality"),
+    ("🔍 Data Quality &amp; Monitoring", "monitoring"),
+    ("📊 Python + Excel Automation", "excel"),
+    ("🐍 Python Automation", "python"),
 ]
-DISPLAY_ORDER = ["📗 Excel &amp; VBA", "🐍 Python", "🗄️ SQL", "🔄 ETL &amp; Data Pipelines", "🤖 Data Science",
+DISPLAY_ORDER = ["📗 Excel &amp; VBA", "📊 Python + Excel Automation", "🐍 Python Automation", "💰 Finance Analytics",
+                 "🔍 Data Quality &amp; Monitoring", "🗄️ SQL", "🔄 ETL &amp; Data Pipelines", "🤖 Data Science",
                  "🧩 Other"]
 LANGUAGE_COLOURS = {"VBA": "#867db1", "Python": "#3776ab", "SQL": "#e38c00", "JavaScript": "#f1e05a",
                     "HTML": "#e34c26", "CSS": "#563d7c"}
@@ -121,8 +126,10 @@ def stats_card(repos: list[dict], languages: dict[str, int]) -> str:
     counts = {heading: 0 for heading in DISPLAY_ORDER}
     for repo in repos:
         counts[group_of(repo)] += 1
-    tiles = [("Projects", len(repos)), ("VBA", counts["📗 Excel &amp; VBA"]), ("Python", counts["🐍 Python"]),
-             ("SQL", counts["🗄️ SQL"]), ("ETL", counts["🔄 ETL &amp; Data Pipelines"]),
+    automation = sum(counts[h] for h in ("📊 Python + Excel Automation", "🐍 Python Automation",
+                                          "🔍 Data Quality &amp; Monitoring"))
+    tiles = [("Projects", len(repos)), ("VBA", counts["📗 Excel &amp; VBA"]), ("Automation", automation),
+             ("Finance", counts["💰 Finance Analytics"]), ("SQL + ETL", counts["🗄️ SQL"] + counts["🔄 ETL &amp; Data Pipelines"]),
              ("Data science", counts["🤖 Data Science"])]
 
     parts = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 150" width="100%" role="img" '
